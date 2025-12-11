@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ساعدني | منصة الخير</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">ساعدني</div>
+    <nav>
+      <a href="#cases">حالات محتاجين</a>
+      <a href="#urgent">تبرعات عاجلة</a>
+      <a href="#partners">شركاء الخير</a>
+      <a href="#contact">اتصل بنا</a>
+    </nav>
+    <div class="actions">
+      <button class="ghost">تسجيل الدخول</button>
+      <button class="primary">إنشاء حساب</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>منصة تربط المحتاجين بالمتبرعين وبنوك الدم والجمعيات</h1>
+        <p>سهولة الوصول للحالات، التحقق، والإشعارات عند قبول التبرع.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#signup">ابدأ الآن</a>
+          <a class="ghost" href="#urgent">شاهد الطلبات العاجلة</a>
+        </div>
+      </div>
+      <div class="card signup-card" id="signup">
+        <h3>إنشاء حساب</h3>
+        <label>الفئة</label>
+        <select id="role">
+          <option value="">اختر الفئة</option>
+          <option value="blood_bank">بنك الدم</option>
+          <option value="organization">جمعية خيرية</option>
+          <option value="donor">متبرع</option>
+          <option value="recipient">محتاج</option>
+        </select>
+        <div id="form-area"></div>
+      </div>
+    </section>
+
+    <section class="filters" id="cases">
+      <h2>الحالات المتاحة</h2>
+      <div class="filter-row">
+        <select id="filter-city">
+          <option value="">كل المدن</option>
+          <option>قنا</option>
+          <option>اسيوط</option>
+          <option>سوهاج</option>
+          <option>المنيا</option>
+          <option>بني سويف</option>
+          <option>الفيوم</option>
+          <option>الجيزة</option>
+          <option>القاهرة</option>
+
+        </select>
+        <select id="filter-type">
+          <option value="">كل أنواع المساعدة</option>
+          <option value="blood">دم</option>
+          <option value="financial">مالية</option>
+          <option value="food">غذائية</option>
+          <option value="medical">طبية</option>
+        </select>
+        <button class="ghost" id="apply-filters">تطبيق الفلاتر</button>
+      </div>
+      <div class="cards-grid" id="cases-grid"></div>
+    </section>
+
+    <section class="accent" id="urgent">
+      <div class="section-head">
+        <h2>تبرعات عاجلة</h2>
+        <p>طلبات دم وكميات حرجة من بنوك الدم</p>
+      </div>
+      <div class="cards-grid" id="urgent-grid"></div>
+    </section>
+
+    <section id="partners">
+      <h2>شركاء الخير</h2>
+      <div class="chips">
+        <span class="chip">جمعية الأمل</span>
+        <span class="chip">بنك الدم المركزي</span>
+        <span class="chip">مبادرة غذاؤنا</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>اتصل بنا</h2>
+      <p>zm771877@gmail.com | 01098744710</p>
+      <p><a href="#">سياسة الخصوصية</a></p>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+
